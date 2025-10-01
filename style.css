@@ -1,0 +1,70 @@
+.form-wrapper{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+#form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: aliceblue;
+}
+#searchInput{
+    width: 500px;
+    border: solid;
+    border-block-color: gainsboro;
+    padding: 3px;
+    margin: 3px;
+    text-align: center;
+}
+#searchbtn{
+    border: none;
+    width: 80px;
+    border-radius: 5px;
+    background: gray;
+    color: white;
+    box-shadow: 1px 3px 5px dimgray;
+}
+#searchbtn:hover{
+    background: darkgray;
+    color: black;
+    box-shadow: 2px 4px 6px dimgray;
+    transform: scale(1.02);
+    transition: all 0.3s ease-in-out;
+}
+#clearbtn {
+    border: none;
+    width: 80px;
+    border-radius: 5px;
+    color: gray;
+    box-shadow: 1px 3px 5px dimgray;
+}
+#clearbtn:hover{
+    background: darkgray;
+    color: black;
+    box-shadow: 2px 4px 6px dimgray;
+    transform: scale(1.02);
+    transition: all 0.3s ease-in-out;
+}
+.image-wrapper{
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.card{
+    border: 1px solid grey;
+    margin-top:10px;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 2px 4px 6px;
+    background: lightgray;
+}
+.card:hover{
+    transform: scale(1.03);
+    transition: all 0.3s ease-in-out;
+    box-shadow: 4px 6px 8px;
+    border:3px solid black;
+}
